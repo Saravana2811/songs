@@ -1,0 +1,7 @@
+opencv-python
+deepface
+mtcnn
+numpy
+spotipy
+python-dotenv
+streamlit
